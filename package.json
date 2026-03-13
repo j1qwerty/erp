@@ -1,0 +1,10 @@
+{
+  "name": "school-management-system",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "npm run start:api & npm run start:client",
+    "start:api": "dotnet run --project SchoolApiService",
+    "start:client": "cd SchoolAppClient.NG && npm start"
+  },
+  "private": true
+}
